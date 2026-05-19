@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Flask / SQLite
+*.db
+*.sqlite
+*.sqlite3
+instance/
+backend/app.db
+backend/instance/
+backend/uploads/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node / Vue
+node_modules/
+.pnpm-store/
+.parcel-cache/
+.vite/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Misc
+*.bak
+*.tmp
